@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>My team</title>
+</head>
+<body>
+    <!-- BEM ==> Block__Element--Modificator -->
+    <header class="site-header">
+        <div class="container header">
+            <!-- header->element, logo-wrapper->element -->
+            <div class="header_logo-wrapper">
+                <a class="header_logo-link" href="/">
+                    <img class="header_logo-img" src="./images/myteam 2.svg" alt="Site Logo" width="160" height="40">
+                </a>
+                <nav class="header_navbar navbar">
+                    <a class="navbar_item" href="#">home</a>
+                    <a class="navbar_item" href="#">about</a>
+                </nav>
+            </div>
+            <a class="header_contact-link" href="tel:+998990007744">contact us</a>
+            <button class="header_menu-btn">
+                <img src="./images/menu.svg" alt="menu icon" width="20" height="17">
+            </button>
+
+        </div>
+    </header>
+
+    <div id="wrapper" class="modal-wrapper">
+        <div class="modal-inner menu">
+            <button class="menu_close-icon">
+                <img src="./images/close.svg" alt="close icon" width="16" height="16">
+            </button>
+            <div class="menu_wrapper">
+                <a class="menu_item" href="#">home</a>
+                <a class="menu_item" href="#">about</a>
+            </div>
+            <button class="menu_btn">contact us</button>
+        </div>
+    </div>
+    <script src="./js/main.js"></script>
+</body>
+</html>
+
